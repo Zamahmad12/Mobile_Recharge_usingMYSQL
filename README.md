@@ -53,7 +53,7 @@ status
 recharge_time
 
 Tools & Skills Used
-
+PowerBI
 MySQL
 
 SQL Joins
